@@ -7,3 +7,4 @@ Features:
 - Subtraction
 - Multiplication
 - Division
+- Modulus
